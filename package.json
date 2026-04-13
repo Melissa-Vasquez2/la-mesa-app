@@ -1,0 +1,14 @@
+{
+  "name": "la-mesa-app",
+  "version": "1.0.0",
+  "description": "Aplicación móvil para restaurante La Mesa",
+  "scripts": {
+    "build": "npm run build:pwa",
+    "build:pwa": "echo 'Listo para construir APK'",
+    "start": "http-server -p 8080"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
