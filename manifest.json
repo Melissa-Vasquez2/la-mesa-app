@@ -1,43 +1,16 @@
 {
   "name": "La Mesa Restaurante",
-  "short_name": "La Mesa",
+  "short_name": "La Mesa", 
   "description": "Sistema de reservas para restaurante",
   "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#1A1410",
   "theme_color": "#C9A84C",
-  "orientation": "portrait",
   "icons": [
     {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23C9A84C'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='%231A1410'%3E🍽️%3C/text%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
-  ],
-  "shortcuts": [
-    {
-      "name": "Reservar",
-      "short_name": "Reservar",
-      "description": "Hacer una reserva",
-      "url": "/index.html?action=reservar",
-      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
-    },
-    {
-      "name": "Ver Menú",
-      "short_name": "Menú",
-      "description": "Ver el menú del día",
-      "url": "/index.html?action=menu",
-      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
-    }
-  ],
-  "categories": ["food", "lifestyle"],
-  "lang": "es",
-  "dir": "ltr"
+  ]
 }
